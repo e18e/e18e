@@ -97,6 +97,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`gray-matter`](./gray-matter.md)                                     | :x:                     |
 | [`gzip-size`](./gzip-size.md)                                         | :x:                     |
 | [`has-yarn`](./has-yarn.md)                                           | :x:                     |
+| [`html-webpack-plugin`](./html-webpack-plugin.md)                     | :x:                     |
 | [`http-proxy`](./http-proxy.md)                                       | :x:                     |
 | [`img-colour`](./img-colour.md)                                       | :x:                     |
 | [`inherits`](./inherits.md)                                           | :x:                     |
@@ -137,6 +138,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`portal-vue`](./portal-vue.md)                                       | :x:                     |
 | [`portfinder`](./portfinder.md)                                       | :x:                     |
 | [`prop-types`](./prop-types.md)                                       | :x:                     |
+| [`protractor`](./protractor.md)                                       | :x:                     |
 | [`qs`](./qs.md)                                                       | :x:                     |
 | [`react-helmet`](./react-helmet.md)                                   | :x:                     |
 | [`read-package-up`](./read-package-up.md)                             | :x:                     |
