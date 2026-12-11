@@ -143,7 +143,11 @@ Thank you to everyone who backed us this year.
 
 ## Looking ahead to 2027
 
-Still figuring out what to put here.
+Framework Performance is heading into its second version. The big goal is to grow beyond meta-frameworks and benchmark frameworks on their own too, which means rethinking the site so the results stay readable as the list grows. We're also adding interaction and rendering benchmarks, to see how each framework holds up with lots of data, and starting to look at security, like how many CVEs each framework has. [@alexanderkaran](https://bsky.app/profile/alexanderkaran.bsky.social) is collecting all of it in the [v2 roadmap](https://github.com/e18e/framework-performance/discussions/1047), and it's a good place to jump in.
+
+On the AI side, we want to make our MCP server and skills more useful, so agents reach for modern, lighter packages by default.
+
+We also want e18e's data to show up in more of the tools people already use, the way it already does in npmx, ESLint and the CLI.
 
 ## Get involved
 
