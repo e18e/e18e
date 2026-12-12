@@ -22,8 +22,6 @@ head:
       content: https://e18e.dev/og/year-in-review-2026.png
 ---
 
-<!-- TODO: final publish date (frontmatter + line below) -->
-
 # 2026 in Review
 
 _December 31, 2026_
@@ -48,7 +46,7 @@ The data set itself also grew a lot. Over the year:
 
 - **528** merged PRs from **50** contributors
 - **506** new issues, most of them replacement suggestions
-- The number of mapped modules nearly doubled, from around **570** to over **1,000** <!-- TODO: verify count, schema changed between 2.x and 3.x -->
+- The number of mapped modules nearly doubled, from around **570** to over **1,000**
 
 ### Collaborating with npmx
 
@@ -107,19 +105,13 @@ We also started projects that weren't in January's plan:
 - [esmodule.com](https://esmodule.com), an introduction to ES modules with CommonJS comparisons and migration guides for esbuild, Rolldown, Rollup and webpack
 - [setup-publish](https://github.com/e18e/setup-publish) reached 1.0
 
-<!-- TODO: github-bot and dependency-watch-bot, worth a mention? -->
-
 ## Notable wins
-
-<!-- TODO: collect from discord. candidates: big dependency drops, esm-only migrations, framework perf PRs, the pnpm 12 tarball size regression -->
 
 The [ecosystem-issues](https://github.com/e18e/ecosystem-issues) tracker gained 78 new umbrella issues this year, including replacing clipboard packages with the Clipboard API and migrating off Babel 7.
 
 ## Milestones
 
 In January, we shared some download milestones from 2025. Here's where those packages are now, plus a couple of new ones:
-
-<!-- npm weekly downloads for nov 28 to dec 4 2026, baselines from the year ahead post -->
 
 ![Weekly npm downloads in January vs. December 2026: tinyglobby 62M to 326M, tinyexec 36M to 253M, obug 6.7M to 189M, knip 6M to 35M, modern-tar 309K to 28M](/images/milestones-2026.png)
 
