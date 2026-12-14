@@ -135,11 +135,40 @@ Thank you to everyone who backed us this year.
 
 ## Looking ahead to 2027
 
-Framework Performance is heading into its second version. The big goal is to grow beyond meta-frameworks and benchmark frameworks on their own too, which means rethinking the site so the results stay readable as the list grows. We're also adding interaction and rendering benchmarks, to see how each framework holds up with lots of data, and starting to look at security, like how many CVEs each framework has. [@alexanderkaran](https://bsky.app/profile/alexanderkaran.bsky.social) is collecting all of it in the [v2 roadmap](https://github.com/e18e/framework-performance/discussions/1047), and it's a good place to jump in.
+We have a lot going on in 2027, let's take a look at some of the big things.
+
+### Framework Performance v2
+
+The Framework Performance project is already heading into its second version!
+
+With the recent launch, the most common question has been: "can you add framework X?". Not every framework is a _meta_ framework, and not every framework aims to fill the same gap as every other. That means our biggest goal now is to grow beyond meta-frameworks and benchmark frameworks on their own too. This means rethinking the site so the results stay readable as the list grows.
+
+On top of that, we have two other focuses: further rendering/interaction benchmarks, and security information. The interaction and rendering benchmarks should show us how each framework holds up with large data sets, while the security information should tell us things like how many CVEs each framework has. [@alexanderkaran](https://bsky.app/profile/alexanderkaran.bsky.social) is collecting all of it in the [v2 roadmap](https://github.com/e18e/framework-performance/discussions/1047), and it's a good place to jump in.
+
+### AI Tooling
 
 On the AI side, we want to make our MCP server and skills more useful, so agents reach for modern, lighter packages by default.
 
 We also want e18e's data to show up in more of the tools people already use, the way it already does in npmx, ESLint and the CLI.
+
+### Baseline Tooling
+
+As part of our push to modernise the ecosystem, we recently added [Baseline](https://web.dev/baseline) tooling to our roadmap!
+
+We're collaborating closely with our friends at Google on this one, and have already made great progress. Big thanks to them for supporting this community :heart:
+
+Baseline tracks when each web feature became available across the core browsers. As per the Baseline documentation, these three stages exist:
+
+- Limited availability: not yet supported across core browsers.
+- Newly available: the feature is supported by all of the core browsers.
+- Widely available: 30 months have passed since the newly available date.
+
+All of this means we should be able to set a "Baseline target" in our codebase and know if we used something too new without a fallback. For example, we could define our project's target as "widely available" to allow only features which core browsers have supported for at least 30 months.
+
+To that end, our roadmap includes:
+
+- Baseline support to the `@e18e/eslint-plugin` ESLint plugin.
+- Baseline information for each framework in the Framework Performance project.
 
 ## Get involved
 
