@@ -46,6 +46,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`core-util-is`](./core-util-is.md)                                   | :x:                     |
 | [`cosmiconfig`](./cosmiconfig.md)                                     | :x:                     |
 | [`cpx`](./cpx.md)                                                     | :x:                     |
+| [`create-hash`](./create-hash.md)                                     | :x:                     |
 | [`create-hmac`](./create-hmac.md)                                     | :x:                     |
 | [`cross-spawn`](./cross-spawn.md)                                     | :x:                     |
 | [`crypto-js`](./crypto-js.md)                                         | :x:                     |
@@ -80,6 +81,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`fast-glob`](./fast-glob.md)                                         | :x:                     |
 | [`feather`](./feather.md)                                             | :x:                     |
 | [`feathers-hooks-common`](./feathers-hooks-common.md)                 | :x:                     |
+| [`fetch-blob`](./fetch-blob.md)                                       | :x:                     |
 | [`fftjs`](./fftjs.md)                                                 | :x:                     |
 | [`find-cache-dir`](./find-cache-dir.md)                               | :x:                     |
 | [`find-cache-directory`](./find-cache-directory.md)                   | :x:                     |
@@ -157,6 +159,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`slice-ansi`](./slice-ansi.md)                                       | :x:                     |
 | [`sort-object`](./sort-object.md)                                     | :x:                     |
 | [`source-map-explorer`](./source-map-explorer.md)                     | :x:                     |
+| [`source-map-support`](./source-map-support.md)                       | :x:                     |
 | [`split`](./split.md)                                                 | :x:                     |
 | [`sqlite3`](./sqlite3.md)                                             | :x:                     |
 | [`stream-buffers`](./stream-buffers.md)                               | :x:                     |
