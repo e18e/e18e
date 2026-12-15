@@ -2,8 +2,9 @@
 title: 2026 in Review
 author:
   - name: Paul Valladares
+  - name: James Garbutt
 sidebar: false
-date: 2026-12-31
+date: 2026-12-15
 head:
   - - meta
     - property: og:type
@@ -24,7 +25,7 @@ head:
 
 # 2026 in Review
 
-_December 31, 2026_
+_December 15, 2026_
 
 ![2026 in Review cover image](/og/year-in-review-2026.png)
 
@@ -44,8 +45,8 @@ v3 gave us what v2 couldn't represent:
 
 The data set itself also grew a lot. Over the year:
 
-- **528** merged PRs from **50** contributors
-- **506** new issues, most of them replacement suggestions
+- **537** merged PRs from **50** contributors
+- **533** new issues, most of them replacement suggestions
 - The number of mapped modules nearly doubled, from around **570** to over **1,000**
 
 ### Collaborating with npmx
@@ -65,7 +66,7 @@ You can catch up on all of them on our [YouTube channel](https://www.youtube.com
 
 ### Framework Performance
 
-The framework tracker went from an idea with imaginary data to a live site at [frameworks.e18e.dev](https://frameworks.e18e.dev), which we [launched in November](/blog/launching-the-framework-performance-project). It tracks dev time and runtime metrics for Astro, Next.js, Nuxt, Pracht, React Router, Solid, SolidStart, SvelteKit, TanStack Start and Void, measured against a plain HTML baseline. With **789** merged PRs this year, it was by far our busiest repo. Big thanks to [@alexanderkaran](https://bsky.app/profile/alexanderkaran.bsky.social) for leading it.
+The framework tracker went from an idea with imaginary data to a live site at [frameworks.e18e.dev](https://frameworks.e18e.dev), which we [launched in November](/blog/launching-the-framework-performance-project). It tracks dev time and runtime metrics for Astro, Next.js, Nuxt, Pracht, React Router, Solid, SvelteKit, TanStack Start and Void, measured against a plain HTML baseline. With **829** merged PRs this year, it was by far our busiest repo. Big thanks to [@alexanderkaran](https://bsky.app/profile/alexanderkaran.bsky.social) for leading it.
 
 Profiling the test apps also found bugs in the frameworks themselves, and contributors sent the fixes upstream:
 
@@ -85,7 +86,7 @@ We published the first version of the [ESLint plugin](https://github.com/e18e/es
 
 In March, [@antfu/eslint-config](https://github.com/antfu/eslint-config) turned it on by default. By mid-March, weekly downloads had gone from around 16,000 to almost 100,000.
 
-In April, we brought in the `ban-dependencies` rule, so every entry in the module-replacements data set now shows up as a lint warning in your editor. Contributors started sending rules of their own too. [@webpro](https://bsky.app/profile/webpro.nl), the author of knip, wrote seven of them, including `prefer-static-collator` and `no-spread-in-reduce`, and [@tkdodo](https://bsky.app/profile/tkdodo.eu) sent a fix.
+In April, we brought in the `ban-dependencies` rule, so every entry in the module-replacements data set now shows up as a lint warning in your editor. Contributors started sending rules of their own too. [@webpro](https://bsky.app/profile/webpro.nl), the author of knip, wrote nine of them, including `prefer-static-collator` and `no-spread-in-reduce`, and [@tkdodo](https://bsky.app/profile/tkdodo.eu) sent a fix.
 
 Today, the plugin is a dependency of Vite, Sentry, Mapbox GL JS, Leaflet, changesets, lint-staged and knip, among many others, and it passed **1 million** weekly downloads.
 
@@ -107,19 +108,19 @@ We also started projects that weren't in January's plan:
 
 ## Notable wins
 
-The [ecosystem-issues](https://github.com/e18e/ecosystem-issues) tracker gained 78 new umbrella issues this year, including replacing clipboard packages with the Clipboard API and migrating off Babel 7.
+The [ecosystem-issues](https://github.com/e18e/ecosystem-issues) tracker gained 90 new umbrella issues this year, including replacing clipboard packages with the Clipboard API and migrating off Babel 7.
 
 ## Milestones
 
 In January, we shared some download milestones from 2025. Here's where those packages are now, plus a couple of new ones:
 
-![Weekly npm downloads in January vs. December 2026: tinyglobby 62M to 326M, tinyexec 36M to 253M, obug 6.7M to 189M, knip 6M to 35M, modern-tar 309K to 28M](/images/milestones-2026.png)
+![Weekly npm downloads in January vs. December 2026: tinyglobby 62M to 340M, tinyexec 36M to 267M, obug 6.7M to 199M, knip 6M to 37M, modern-tar 309K to 30M](/images/milestones-2026.png)
 
-- [tinyglobby](https://www.npmjs.com/package/tinyglobby) reached 326M weekly downloads, up from 62M
-- [tinyexec](https://www.npmjs.com/package/tinyexec) reached 253M weekly downloads, up from 36M
-- [obug](https://www.npmjs.com/package/obug) reached 189M weekly downloads, up from 6.7M
-- [knip](https://www.npmjs.com/package/knip) reached 35M weekly downloads, up from 6M
-- [modern-tar](https://www.npmjs.com/package/modern-tar) reached 28M weekly downloads, up from 309K
+- [tinyglobby](https://www.npmjs.com/package/tinyglobby) reached 340M weekly downloads, up from 62M
+- [tinyexec](https://www.npmjs.com/package/tinyexec) reached 267M weekly downloads, up from 36M
+- [obug](https://www.npmjs.com/package/obug) reached 199M weekly downloads, up from 6.7M
+- [knip](https://www.npmjs.com/package/knip) reached 37M weekly downloads, up from 6M
+- [modern-tar](https://www.npmjs.com/package/modern-tar) reached 30M weekly downloads, up from 309K
 - [module-replacements](https://www.npmjs.com/package/module-replacements) passed 1.3M weekly downloads
 - [@e18e/eslint-plugin](https://www.npmjs.com/package/@e18e/eslint-plugin) passed 1M weekly downloads, less than a year after its first release
 
