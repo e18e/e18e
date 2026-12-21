@@ -115,6 +115,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`jsonwebtoken`](./jsonwebtoken.md)                                   | :x:                     |
 | [`jsx-ast-utils`](./jsx-ast-utils.md)                                 | :x:                     |
 | [`jszip`](./jszip.md)                                                 | :x:                     |
+| [`karma`](./karma.md)                                                 | :x:                     |
 | [`lodash-underscore`](./lodash-underscore.md)                         | :x:                     |
 | [`lru-cache`](./lru-cache.md)                                         | :x:                     |
 | [`materialize-css`](./materialize-css.md)                             | :x:                     |
@@ -151,6 +152,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`rimraf`](./rimraf.md)                                               | :x:                     |
 | [`rollup-plugin-babel`](./rollup-plugin-babel.md)                     | :x:                     |
 | [`rollup-plugin-commonjs`](./rollup-plugin-commonjs.md)               | :x:                     |
+| [`rollup-plugin-json`](./rollup-plugin-json.md)                       | :x:                     |
 | [`rollup-plugin-node-resolve`](./rollup-plugin-node-resolve.md)       | :x:                     |
 | [`rollup-plugin-terser`](./rollup-plugin-terser.md)                   | :x:                     |
 | [`schema-validation`](./schema-validation.md)                         | :x:                     |
