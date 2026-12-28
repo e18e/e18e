@@ -27,7 +27,9 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | --------------------------------------------------------------------- | ----------------------- |
 | [`@jsdevtools/ez-spawn`](./ez-spawn.md)                               | :x:                     |
 | [`axios`](./fetch.md)                                                 | :x:                     |
+| [`babel-eslint`](./babel-eslint.md)                                   | :x:                     |
 | [`bcrypt`](./bcrypt.md)                                               | :x:                     |
+| [`benchmark`](./benchmark.md)                                         | :x:                     |
 | [`better-auth-cli`](./better-auth-cli.md)                             | :x:                     |
 | [`bluebird`](./bluebird-q.md)                                         | :x:                     |
 | [`body-parser`](./body-parser.md)                                     | :x:                     |
@@ -37,6 +39,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`buffer-equals`](./buffer-equals.md)                                 | :x:                     |
 | [`builtin-modules`](./builtin-modules.md)                             | :x:                     |
 | [`chalk`](./chalk.md)                                                 | :ballot_box_with_check: |
+| [`circular-json`](./circular-json.md)                                 | :x:                     |
 | [`classnames`](./classnames.md)                                       | :x:                     |
 | [`clean-webpack-plugin`](./clean-webpack-plugin.md)                   | :x:                     |
 | [`cli-builders`](./cli-builders.md)                                   | :x:                     |
@@ -59,6 +62,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`desm`](./desm.md)                                                   | :x:                     |
 | [`detect-package-manager`](./detect-package-manager.md)               | :x:                     |
 | [`dev-null`](./dev-null.md)                                           | :x:                     |
+| [`diff-match-patch`](./diff-match-patch.md)                           | :x:                     |
 | [`dot-prop`](./dot-prop.md)                                           | :x:                     |
 | [`dotenv`](./dotenv.md)                                               | :x:                     |
 | [`duplexer`](./duplexer.md)                                           | :x:                     |
@@ -126,9 +130,11 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`mkdirp`](./mkdirp.md)                                               | :x:                     |
 | [`mockdate`](./mockdate.md)                                           | :x:                     |
 | [`moment`](./moment.md)                                               | :x:                     |
+| [`nitropack`](./nitropack.md)                                         | :x:                     |
 | [`node-telegram-bot-api`](./node-telegram-bot-api.md)                 | :x:                     |
 | [`npm-check`](./npm-check.md)                                         | :x:                     |
 | [`npm-run-all`](./npm-run-all.md)                                     | :x:                     |
+| [`nyc`](./nyc.md)                                                     | :x:                     |
 | [`object-hash`](./object-hash.md)                                     | :x:                     |
 | [`open`](./open.md)                                                   | :x:                     |
 | [`ora`](./ora.md)                                                     | :x:                     |
@@ -140,8 +146,10 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`pkg-dir`](./pkg-dir.md)                                             | :x:                     |
 | [`portal-vue`](./portal-vue.md)                                       | :x:                     |
 | [`portfinder`](./portfinder.md)                                       | :x:                     |
+| [`process-ancestry`](./process-ancestry.md)                           | :x:                     |
 | [`prop-types`](./prop-types.md)                                       | :x:                     |
 | [`protractor`](./protractor.md)                                       | :x:                     |
+| [`ps-tree`](./ps-tree.md)                                             | :x:                     |
 | [`qs`](./qs.md)                                                       | :x:                     |
 | [`react-helmet`](./react-helmet.md)                                   | :x:                     |
 | [`read-package-up`](./read-package-up.md)                             | :x:                     |
@@ -155,6 +163,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`rollup-plugin-json`](./rollup-plugin-json.md)                       | :x:                     |
 | [`rollup-plugin-node-resolve`](./rollup-plugin-node-resolve.md)       | :x:                     |
 | [`rollup-plugin-terser`](./rollup-plugin-terser.md)                   | :x:                     |
+| [`sane`](./sane.md)                                                   | :x:                     |
 | [`schema-validation`](./schema-validation.md)                         | :x:                     |
 | [`semver`](./semver.md)                                               | :x:                     |
 | [`shortid`](./shortid.md)                                             | :x:                     |
@@ -164,6 +173,7 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`source-map-support`](./source-map-support.md)                       | :x:                     |
 | [`split`](./split.md)                                                 | :x:                     |
 | [`sqlite3`](./sqlite3.md)                                             | :x:                     |
+| [`storybook-test-runner`](./storybook-test-runner.md)                 | :x:                     |
 | [`stream-buffers`](./stream-buffers.md)                               | :x:                     |
 | [`string-width`](./string-width.md)                                   | :x:                     |
 | [`strip-ansi`](./strip-ansi.md)                                       | :x:                     |
@@ -174,9 +184,11 @@ Where it was not possible to contribute upstream to the existing modules, replac
 | [`tokml`](./tokml.md)                                                 | :x:                     |
 | [`traverse`](./traverse.md)                                           | :ballot_box_with_check: |
 | [`tsc`](./tsc.md)                                                     | :x:                     |
+| [`tslint`](./tslint.md)                                               | :x:                     |
 | [`tsup`](./tsup.md)                                                   | :x:                     |
 | [`tweetnacl`](./tweetnacl.md)                                         | :x:                     |
 | [`typescript-native-preview`](./typescript-native-preview.md)         | :x:                     |
+| [`ua-parser-js`](./ua-parser-js.md)                                   | :x:                     |
 | [`uri-js`](./uri-js.md)                                               | :x:                     |
 | [`utf8`](./utf8.md)                                                   | :x:                     |
 | [`uuidv4`](./uuidv4.md)                                               | :x:                     |
